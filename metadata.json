@@ -1,0 +1,6 @@
+{
+  "name": "ChestClaim",
+  "description": "Automatic Twitch Channel Points bonus chest clicker builder, Chrome extension packager, and live MutationObserver simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
